@@ -8,6 +8,9 @@ This project creates a **comprehensive flu shots dashboard** for the year 2022. 
 - A **list of patients** and their flu shot status  
 
 The dashboard helps healthcare administrators make **data-driven decisions** and understand vaccination patterns across populations.
+## Dashboard Screenshot
+
+![Flu Shot Dashboard](Dashboard.png)
 
 ---
 
@@ -74,12 +77,6 @@ We construct a query that:
 
 4. **Patient Flu Shot Status Table**  
    - Lists patients and whether they received a flu shot  
-
----
-
-## Dashboard Screenshot
-
-![Flu Shot Dashboard](Dashboard.png)
 
 ---
 
